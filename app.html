@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Safe Ride Verification App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+
+        header {
+            background-color: #1e88e5;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #1e88e5;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #1565c0;
+        }
+
+        .emergency {
+            background-color: red;
+            margin-top: 15px;
+        }
+
+        .status {
+            padding: 10px;
+            margin-top: 10px;
+            background-color: #e3f2fd;
+            border-left: 5px solid #1e88e5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 13px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>Safe Ride Verification App</header>
+
+<div class="container">
+
+    <!-- User Login -->
+    <div class="card">
+        <h3>User Login</h3>
+        <input type="text" placeholder="Enter Mobile Number">
+        <input type="password" placeholder="Enter Password">
+        <button>Login</button>
+    </div>
+
+    <!-- Driver Verification -->
+    <div class="card">
+        <h3>Verify Driver Details</h3>
+        <input type="text" placeholder="Driver Name">
+        <input type="text" placeholder="Vehicle Number">
+        <select>
+            <option>Select Vehicle Type</option>
+            <option>Cab</option>
+            <option>Auto</option>
+            <option>Bike</option>
+        </select>
+        <button>Verify Driver</button>
+    </div>
+
+    <!-- OTP Ride Verification -->
+    <div class="card">
+        <h3>Ride OTP Verification</h3>
+        <input type="text" placeholder="Enter OTP">
+        <button>Verify Ride</button>
+    </div>
+
+    <!-- Ride Status -->
+    <div class="card">
+        <h3>Ride Status</h3>
+        <div class="status">
+            Ride Verified ✔️ <br>
+            Driver Matched ✔️ <br>
+            Safe to Travel
+        </div>
+    </div>
+
+    <!-- Emergency Button -->
+    <div class="card">
+        <h3>Emergency Support</h3>
+        <button class="emergency">Emergency SOS</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Safe Ride Verification | Student Project
+</footer>
+
+</body>
+</html>
